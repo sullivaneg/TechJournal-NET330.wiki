@@ -69,7 +69,40 @@ range 192.168.3.200 192.168.3.205;
 option routers 192.168.3.1;     
 }      
 ```       
-> 6. Start DHCP server 
+> 6. Start DHCP server -> ```sudo systemctl start isc-dhcp-server```    
+> 7. Check that its working with ```sudo systemctl start isc-dhcp-server``` -> should show that its active
+> > * Can also check with systemctl status isc-dhcp-server```
+
+## Setting up DHCP for Foster Laptop
+### Step 1: Set Foster Laptop to DHCP
+> 1. Open Root Terminal on Kali
+> 2. '''nmtui'''
+> 3. Edit a connection -> Make sure IPv4 is set to Automatic -> ok -> exit
+### Step 2: Obtain an address
+> 1. (If not in root terminal add sudo to the beginning of the next two commands) ```dhclient -r eth0``` will release your IP
+> 2. ```dhclient etho``` will renew your IP from DHCP
+
+### Step 3: Check IP Config
+> 1. ```ifconfig```     
+>    
+> ![IMG_1553](https://github.com/user-attachments/assets/bb6a8d1c-b750-4df9-922a-fb27a00b8e06)     
+>     
+
+## Troubleshooting
+DHCP wasn't working do we added a route on the Skiff Server.     
+> ```sudo ip route add 192.168.3.0/24 via 192.168.1.1```
+
+***
+# New Cisco or Kali Commands
+## Kali
+* ```dhclient -r <interface>``` -> releases your IP address
+* ```dhclient <interface>``` -> renews your IP
+
+## Cisco
+* Updating a router with the IP address of the DHCP server
+* * interface <interface>
+* * ip helper-address <IP Addr of DHCP server>
+
 
  
 
