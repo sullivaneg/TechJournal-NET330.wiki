@@ -103,6 +103,13 @@ DHCP wasn't working do we added a route on the Skiff Server.
 * * interface <interface>
 * * ip helper-address <IP Addr of DHCP server>
 
-
+*** 
+# Booting Classroom NUCS into Kali Linux
+1. Power off the Workstation
+2. Plug the USB Thumbdrive into the powered off workstation
+3. Hit the F10 key during the NUC screen
+4. From the Boot Menu - Select "UEFI Vendor Product Code 2"
+5. Select "Live System (amd64)" (first option) from the menu
+6. If it prompts for a signin pass word use kali defaults
  
 
