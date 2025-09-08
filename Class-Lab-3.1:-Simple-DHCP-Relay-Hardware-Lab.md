@@ -59,7 +59,7 @@ In this lab we are creating the environment from Week 1 but setting up the Skiff
 > 2. We Assigned the manual IP address to 192.168.1.100
 > 3. edit /etc/default/isc-dhcp-server => update line to '''INTERFACESv4="eth0"'''
 > 5. edit /etc/dhcp/dhcpd.conf => add the following subnet definitions to the bottom of the file
-> > * '''subnet 192.168.1.0 netmask 255.255.255.0 {     
+> > '''subnet 192.168.1.0 netmask 255.255.255.0 {     
 range 192.168.1.200 192.168.1.205;     
 option routers 192.168.1.1;     
 }     
