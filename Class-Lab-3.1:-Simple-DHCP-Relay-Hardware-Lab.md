@@ -12,8 +12,8 @@ In this lab we are creating the environment from Week 1 but setting up the Skiff
 ## Lab Setup
 ### Step 1: Cabling
 > 1. Plugged Ethernet cables into the Router
-> > * Cable from Emma's Workstation (Foster Laptop) 192.168.3.0 Network = FastEthernet 0/1
-> > * Cable from Seraphim's Workstation (Skiff Server) 192.168.1.0 Network = FastEthernet 0/0
+> * * Cable from Emma's Workstation (Foster Laptop) 192.168.3.0 Network = FastEthernet 0/1
+> * * Cable from Seraphim's Workstation (Skiff Server) 192.168.1.0 Network = FastEthernet 0/0
 > 2. Console Cable from Luc's Workstation to the Console port on the router
 
 ### Step 2: Connect to Router using Putty on Router Workstation
