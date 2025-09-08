@@ -69,7 +69,7 @@ range 192.168.3.200 192.168.3.205;
 option routers 192.168.3.1;     
 }      
 ```       
-
+> 6. Start DHCP server 
 
  
 
