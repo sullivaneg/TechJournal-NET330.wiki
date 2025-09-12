@@ -41,7 +41,7 @@ network
 ## Module 3: Enterprise DHCP
 > [[Module 3 Notes]]  
 >
-> [[Class Lab 3-1: Simple DHCP Relay Hardware Lab]]    
+> [[Class Lab 3.1: Simple DHCP Relay Hardware Lab]]    
 >     
 > [[Lab 3-1: DHCP Capture]]     
 >    
