@@ -88,15 +88,40 @@ name <name>
 (config-if)ip address 10.11.x.x 255.x.x.x
 ```
 
+ie).   
     
+<img width="341" height="92" alt="image" src="https://github.com/user-attachments/assets/9c70e268-fa57-4336-a075-ca548965cc80" />   
+   
+3. Verification: Check if you can ping between two systems on different VLANs in EAST.     
+    
+<img width="958" height="138" alt="image" src="https://github.com/user-attachments/assets/8898862d-829f-4e97-8511-b04a6a2a7865" />
+    
+## Step 5: Configure East-West Trunk
+1. Configure Gigabit Ethernet 0/1 on East and West Core switches as trunk ports
+2. Copper Cross over cable them
+3. Verification: You should be able to ping between all devices (done)
 
+*** 
+# Lab Journal Entry
+## How to navigate different modes on a Cisco Switch/Router
+* from ```Switch>``` ```enable``` gives you privileged access and brings you to ```Switch#```
+* from ```Switch#``` ```conf t``` (or configure terminal) enters global configuration mode which allows you to execute commands and brings you to ```Switch(config)#```
+* from ```Switch(config)#``` if you use an ```interface``` command such as ```interface FastEthernet0/1``` it will bring you to ```Switch(config-if)```
+* ```exit``` will bring you back to the previous mode
 
+## Commands to create VLANS on switch
+See step 1.1.1
 
+## Setting access and trunk ports on switch
+### Trunk
+See Step 2.2
 
+### Access 
+```
+(config)#interface FastEthernet0/x
+(config-if)#switchport mode access
+(config-if)#switchport access vlan 100
+```
 
-
-
-Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
-Commands to create VLANS on switch
-Setting access and trunk ports on switch
-Configure interfaces in "ranges"
+## Configure interfaces in "ranges"
+See step 1.1.2
