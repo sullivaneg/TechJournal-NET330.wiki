@@ -27,7 +27,7 @@ In this lab we are connecting and configuring VLANs on this start file:
 > * VLAN 130 (Lab1) on ports 21-24 (East-Edge-02 only)
 > * VLAN 140 (Lab2) on ports 21-24 (West-Edge-02 only)
 
-> ```
+```
 (config)interface range FastEthernet0/x-y
 (config-if-range)switchport access vlan z
 ```
