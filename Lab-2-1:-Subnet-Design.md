@@ -43,6 +43,8 @@ In this lab we are connecting and configuring VLANs on this start file:
 <img width="1363" height="435" alt="Screenshot 2025-09-15 at 10 19 35 AM" src="https://github.com/user-attachments/assets/dcdbba59-2d5e-4d29-91dc-3da31ca2846b" />
    
 ### Step 1.4: Verifying that Step 1 is done
+(Note: I took these screenshots after the lab was complete so I was able to ping between VLANs on different switches)
+
 1. Pinging all devices in the FacStaff VLAN + a random one outside of VLAN.    
      
 <img width="850" height="374" alt="image" src="https://github.com/user-attachments/assets/e062a0ab-09c2-4c5a-92dc-3a5b8eee1973" />
@@ -57,7 +59,35 @@ In this lab we are connecting and configuring VLANs on this start file:
 <img width="804" height="94" alt="image" src="https://github.com/user-attachments/assets/cc76ebbe-4c76-439a-aa81-bf42532c5407" />
     
 
- 
+## Step 2: Configure Trunking
+1. Configure trunk ports for the Core switches 
+* Add plans 100, 110, 130, and 140 to the vlan database on core switches
+```
+vlan x
+name <name>
+```
+2. Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate VLANS
+```
+(config)#interface FastEthernet0/x
+(config-if)#switchport mode trunk
+(config-if)#switchport trunk allowed vlan add <vlan #>
+```
+3. Configure FastEthernet 0/1 as the trunk port for relevant VLANs on the edge switches
+
+## Step 3: Connect Edge Switches to Core
+* Using copper cross-over cables connect the trunk ports between edge and core switches
+
+## Step 4: Enable Routing on EAST-Core Switch
+1. Enable Routing on East-Core Switch
+```
+(config)#ip routing
+```
+2. Assign the router addresses from VLANS 100, 110, 130, 140 to East Core
+```
+(config)#interface vlan x
+(config-if)ip address 10.11.x.x 255.x.x.x
+```
+
     
 
 
