@@ -32,7 +32,7 @@ network
 ## Module 2: VLSM
 > [[Module 2 Notes]]    
 >     
-> [[Lab 2-1: Subnet Design]]
+> [[Lab 2.1: Subnet Design]]
 
 ## Module 3: Enterprise DHCP
 > [[Module 3 Notes]]  
