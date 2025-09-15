@@ -24,14 +24,10 @@ network
 * How to integrate various technologies into an existing network
 
 # Tech Lab Journals
-## Module 1: IP Review
-> [[Module 1 Notes]]    
+## Module 1: IP Review   
+> Lab 1-1: Simple Network Hardware Lab      
 >    
-> [[Lab 1-1: Simple Network Hardware Lab]]    
->     
-> [[Lab 1-2: Register for Cisco Net Academy]]     
->    
-> [[Lab 1-3: Packet Tracer Review]]
+> Lab 1-3: Packet Tracer Review
 
 ## Module 2: VLSM
 > [[Module 2 Notes]]    
