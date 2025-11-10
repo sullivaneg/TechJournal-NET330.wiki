@@ -21,13 +21,29 @@ To build the following network in Packet Tracer:
 1. Open CLI -> ```enable``` -> ```conf t```
 2. ```ip routing```
 
-### Define appropriate VLANs from CLI
+### Define appropriate VLANs from CLI (For all switches)
 > **Cisco Commands:**
-> from Switch(config)#```interface vlan x```
+> from Switch(config)#```vlan x```
 > ```Name <name>```
 
 > **West MLS**
 > * West Clinic
 > * West Admin
+
+> **Central MLS**
+> * All
+
+> **East MLS**
+> * East Clinic
+> * East Admin
+
+### Create VLAN interfaces to act as the default gateway for area VLANS
+> **Cisco Commands:**
+> from Switch(config)# ```interface vlan x```
+> ```ip address x.x.x.x 255.x.x.x```
+
+**INTERFACES**
+*   
+
 
 
