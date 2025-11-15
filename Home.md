@@ -49,7 +49,7 @@ network
 ## Module 4
 > [[Module 4 Notes]]   
 >   
-> [[Alternative - Lab 4-1: Small Enterprise Lab]]   
+> [[Alternative Lab 4 1: Small Enterprise Lab]]   
 
 ## Module 5: Small Enterprise Class Lab
 > [[Module 5 Notes]]    
