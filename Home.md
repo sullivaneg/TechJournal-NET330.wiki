@@ -25,6 +25,8 @@ network
 
 # Tech Lab Journals
 ## Module 1: IP Review   
+> [[Week 1 Notes]]     
+>     
 > Lab 1-1: Simple Network Hardware Lab      
 >    
 > Lab 1-3: Packet Tracer Review
