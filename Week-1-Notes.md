@@ -49,11 +49,11 @@
 * OSI Model
 * Network ID -> Host ID -> MAC Address
 * Three types of communication in an IPv4 Network
-* * Unicast: The process of sending a packet from one host to an individual host.
-* * Broadcast: The process of sending a packet from one host to all hosts in the network.
-* * Multicast: The process of sending a packet from one host to a selected group of hosts.
-* * * IP range 224.0.0.0 to 239.255.255.255 reserved for multicast
-* * * Multicast uses UDP
+    * Unicast: The process of sending a packet from one host to an individual host.
+    * Broadcast: The process of sending a packet from one host to all hosts in the network.
+    * Multicast: The process of sending a packet from one host to a selected group of hosts.
+        * IP range 224.0.0.0 to 239.255.255.255 reserved for multicast
+        * Multicast uses UDP
 
 
 <img width="464" height="272" alt="Screenshot 2025-11-15 at 8 53 39 PM" src="https://github.com/user-attachments/assets/a1ea937a-33a2-48e1-a85c-7d737d9c32d8" />
