@@ -33,11 +33,11 @@
 1. configure terminal
 > * Attach a terminal or PC with terminal emulation (for example, Hyper Terminal) to the console port of the switch.
 > * Use these terminal settings:
-> * * Bits per second (baud): 9600
-> * * Data bits: 8
-> * * Parity: None
-> * * Stop bits: 1
-> * * Flow Control: Xon/Xoff
+>     * Bits per second (baud): 9600
+>     * Data bits: 8
+>     * Parity: None
+>     * Stop bits: 1
+>     * Flow Control: Xon/Xoff
 
 2. Unplug Switch Power
 3. Hold down the mode button located on the left side of the front panel, while you reconnect the power cable to the switch.
