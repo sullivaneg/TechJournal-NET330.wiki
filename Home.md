@@ -54,7 +54,7 @@ network
 > [[Alternative Lab 4.1: Small Enterprise Lab]]   
 
 ## Module 5: Small Enterprise Class Lab
-> [[Module 5 Notes]]    
+> [[Module 5 Notes and DNS Security Assignment]]    
 >   
 > [[Lab 5.1: Small Enterprise Class Lab]]    
 
