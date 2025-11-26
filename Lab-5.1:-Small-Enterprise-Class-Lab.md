@@ -18,4 +18,18 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
   * "Clinic" VLAN used for Dr.'s and Nurses (300 IP's)
   * "Visitor" VLAN used by patients and guests (300 IP's)
   * "Office" VLAN used for administrative staff (300 IP's)
-  * "Counseling" VLAN used by mental health practice (150 IPs)
+  * "Counseling" VLAN used by mental health practice (150 IPs)     
+     
+<img width="1125" height="185" alt="Screenshot 2025-11-26 at 4 25 41 PM" src="https://github.com/user-attachments/assets/53f2f833-04f3-4f47-8692-7a01219a7d58" />
+
+# Part 1: Design the Network in Packet Tracer
+**Requirements:**<br>
+* Create Border/Distribution, Core, and Edge boundaries
+* NOTE: we will be using 1 Distribution area in this lab for simplicity - and the single Distribution Switch/Router is also the Border Router
+* Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing): 
+  * use 2960's
+* Core: North-Core, South-Core, and Data-Center-Core switches 
+  * use 2960's
+  * Add 2 servers to the core - one will be for DNS and one for DHCP
+* Border/Distribution: Hospital Router (Use 3560 Multilayer Switch)
+
