@@ -47,7 +47,7 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
 > * VLAN 300: ip address 10.18.6.1 255.255.255.0
 > * VLAN 1: ip address 10.18.7.1 255.255.255.0 (```no shutdown```)     
      
-<img width="735" height="78" alt="Screenshot 2025-11-26 at 5 42 20 PM" src="https://github.com/user-attachments/assets/d84bff89-d085-4c46-b416-54889f4ff9b7" /><br>
+<img width="733" height="79" alt="Screenshot 2025-11-26 at 5 46 03 PM" src="https://github.com/user-attachments/assets/128ab451-82a4-4310-8848-ab75fd8d62fc" /><br>
 4. 
 
 
