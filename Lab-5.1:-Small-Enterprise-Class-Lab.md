@@ -38,7 +38,16 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
 # Part 3: Build
 ## Configure Hospital Router
 1. Enable Router -> enable -> conf t ->```ip routing```
-2. Add VLAN to Router -> ```vlan x``` -> ```name <name>```
-3. Add IP addresses to VLAN interfaces ([Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Alternative-Lab-4.1:-Small-Enterprise-Lab#create-vlan-interfaces-to-act-as-the-default-gateway-for-area-vlans))
+2. Add VLAN to Router ([Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Alternative-Lab-4.1:-Small-Enterprise-Lab#define-appropriate-vlans-from-cli-for-all-switches))
+3. Add IP addresses to VLAN interfaces ([Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Alternative-Lab-4.1:-Small-Enterprise-Lab#define-appropriate-vlans-from-cli))
+> **INTERFACES**
+> * VLAN 100: ip address 10.18.0.1 255.255.254.0
+> * VLAN 120: ip address 10.18.2.1 255.255.254.0
+> * VLAN 200: ip address 10.18.4.1 255.255.254.0
+> * VLAN 300: ip address 10.18.6.1 255.255.255.0
+> * VLAN 1: ip address 10.18.7.1 255.255.255.0 (```no shutdown```)     
+     
+<img width="735" height="78" alt="Screenshot 2025-11-26 at 5 42 20 PM" src="https://github.com/user-attachments/assets/d84bff89-d085-4c46-b416-54889f4ff9b7" /><br>
+4. 
 
 
