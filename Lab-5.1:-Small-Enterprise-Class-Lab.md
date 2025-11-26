@@ -31,5 +31,14 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
 * Core: North-Core, South-Core, and Data-Center-Core switches 
   * use 2960's
   * Add 2 servers to the core - one will be for DNS and one for DHCP
-* Border/Distribution: Hospital Router (Use 3560 Multilayer Switch)
+* Border/Distribution: Hospital Router (Use 3560 Multilayer Switch)      
+    
+<img width="1149" height="443" alt="Screenshot 2025-11-26 at 5 20 52 PM" src="https://github.com/user-attachments/assets/265adb48-c514-444e-97eb-090abf04477c" />    
+   
+# Part 3: Build
+## Configure Hospital Router
+1. Enable Router -> enable -> conf t ->```ip routing```
+2. Add VLAN to Router -> ```vlan x``` -> ```name <name>```
+3. Add IP addresses to VLAN interfaces ([Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Alternative-Lab-4.1:-Small-Enterprise-Lab#create-vlan-interfaces-to-act-as-the-default-gateway-for-area-vlans))
+
 
