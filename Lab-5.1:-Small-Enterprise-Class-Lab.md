@@ -22,7 +22,7 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
      
 <img width="1125" height="185" alt="Screenshot 2025-11-26 at 4 25 41 PM" src="https://github.com/user-attachments/assets/53f2f833-04f3-4f47-8692-7a01219a7d58" />
 
-# Part 1: Design the Network in Packet Tracer
+# Part 2: Design the Network in Packet Tracer
 **Requirements:**<br>
 * Create Border/Distribution, Core, and Edge boundaries
 * NOTE: we will be using 1 Distribution area in this lab for simplicity - and the single Distribution Switch/Router is also the Border Router
