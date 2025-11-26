@@ -41,31 +41,31 @@ network
 >
 > [[Class Lab 3.1: Simple DHCP Relay Hardware Lab]]    
 >     
-> [[Lab 3-1: DHCP Capture]]     
+> [[Lab 3.1: DHCP Capture]]     
 >    
-> [[Lab 3-2: Lab Prep]]     
+> [[Lab 3.2: Lab Prep]]     
 >     
-> [[Lab 3-3: DHCP Server in Packet Tracer]]    
+> [[Lab 3.3: DHCP Server in Packet Tracer]]    
 >    
 
 ## Module 4
 > [[Module 4 Notes]]   
 >   
-> [[Alternative Lab 4 1: Small Enterprise Lab]]   
+> [[Alternative Lab 4.1: Small Enterprise Lab]]   
 
 ## Module 5: Small Enterprise Class Lab
 > [[Module 5 Notes]]    
 >   
-> [[Lab 5-1: Small Enterprise Class Lab]]    
+> [[Lab 5.1: Small Enterprise Class Lab]]    
 
 ## Module 6: NAT
 > [[Module 6 Notes]]    
 >     
-> [[Lab 6-1: NAT Configuration - Static NAT]]   
+> [[Lab 6.1: NAT Configuration - Static NAT]]   
 >    
-> [[Lab 6-2: NAT Configuration - PAT]]    
+> [[Lab 6.2: NAT Configuration - PAT]]    
 >     
-> [[Lab 6-3: NAT LAB 3 - Champlain Example Lab]]
+> [[Lab 6.3: NAT LAB 3 - Champlain Example Lab]]
 
 ## Module 7: 
 > [[Module 7 Notes]]
@@ -76,32 +76,32 @@ network
 ## Module 8: OSPF
 > [[Module 8 Notes]]    
 >    
-> [[Lab 8-1A: OSPF Class Hardware Lab]]      
+> [[Lab 8.1A: OSPF Class Hardware Lab]]      
 >     
-> [[Lab 8-1B: OSPF PT Activity]]
+> [[Lab 8.1B: OSPF PT Activity]]
 
 ## Module 9: BGP
 > [[Module 9 Notes]]     
 >    
 > [[CL 9: BGP Hardware Lab]]    
 >    
-> [[9-1: Build-a-Network: Challenge 1]]     
+> [[9.1: Build-a-Network: Challenge 1]]     
 >    
-> [[9-2: Build-a-Network: Challenge 2]]    
+> [[9.2: Build-a-Network: Challenge 2]]    
 
 ## Module 11: Network Zoning   
 > [[Module 11 Notes]]     
 >    
 > Quiz 2    
 >   
-> [[Lab 11-1: Cisco Access-List Assignments]]
+> [[Lab 11.1: Cisco Access-List Assignments]]
 
 ## Module 12: IPv6
 > [[Module 12 Notes]]    
 >    
-> [[Lab 12-1 IPv6 Lab]]
+> [[Lab 12.1 IPv6 Lab]]
 
 ## Module 13: VPN
 > [[Module 13 Notes]]    
 >    
-> [[Lab 13-1 IPSEC Packet Tracer 1]]   
+> [[Lab 13.1 IPSEC Packet Tracer 1]]   
