@@ -68,13 +68,13 @@
 <br>IP Address Management (IPAM) is a suite of tools that automatically discover IP address infrastructure servers and DNS servers on your network and allow you to manage them from a central interface (3). It allows you to track and manage an IP address space in a TCP/IP network. It allows you to see which addresses have been assigned, which are available, and what is causing issues. It tracks when IPs are assigned and released and creates logs of who has what. These records include hostname, device hardware requirements, assignment status and last activity time. IPAM also allows you to organize your assigned IPs and other items into subnets and segments. Many organizations use this because it allows you to easily see and manage all your IPs in your network. It has a dashboard and trend views to visualize what your IP space looks like and what it might need (7).<br>
 
 
-<br>**Work Cited**
-(1) Adhithiya K, V. (2025, May). Configuring DNS Recursion and Forwarder settings. Pitstop. https://pitstop.manageengine.com/portal/en/kb/articles/configuring-dns-recursion-and-forwarder-settings 
-(2) Infoblox. (n.d.). Chapter 18 DNS views. docs.infoblox.com. https://docs.infoblox.com/space/NAG8/22280613/Chapter+18+DNS+Views 
-(3) Robinharwood. (n.d.). Ip Address Management (IPAM). Microsoft Learn. https://learn.microsoft.com/en-us/windows-server/networking/technologies/ipam/ipam-top 
-(4) Team, V. (2024, July 22). Securing your recursive DNS server. https://vercara.digicert.com/resources/securing-your-recursive-dns-server 
-(5) U.S. Department of Homeland Security. (2019, June 4). DNS amplification attacks | CISA. Cybersecurity and Infrastructure Security Agency. https://www.cisa.gov/news-events/alerts/2013/03/29/dns-amplification-attacks 
-(6) US-CERT. (2006). The continuing denial of service threat posed by DNS recursion (v2.0) US-CERT. https://www.cisa.gov/sites/default/files/publications/DNS-recursion033006.pdf 
-(7) What is Ipam?. Infoblox. (2025, September 4). https://www.infoblox.com/glossary/ipam-ip-address-management/ 
-(8) What is recursive DNS? | cloudflare. Cloudflare. (n.d.). https://www.cloudflare.com/learning/dns/what-is-recursive-dns/ 
+<br>**Work Cited**<br>
+(1) Adhithiya K, V. (2025, May). Configuring DNS Recursion and Forwarder settings. Pitstop. https://pitstop.manageengine.com/portal/en/kb/articles/configuring-dns-recursion-and-forwarder-settings<br>
+(2) Infoblox. (n.d.). Chapter 18 DNS views. docs.infoblox.com. https://docs.infoblox.com/space/NAG8/22280613/Chapter+18+DNS+Views<br> 
+(3) Robinharwood. (n.d.). Ip Address Management (IPAM). Microsoft Learn. https://learn.microsoft.com/en-us/windows-server/networking/technologies/ipam/ipam-top<br>
+(4) Team, V. (2024, July 22). Securing your recursive DNS server. https://vercara.digicert.com/resources/securing-your-recursive-dns-server<br>
+(5) U.S. Department of Homeland Security. (2019, June 4). DNS amplification attacks | CISA. Cybersecurity and Infrastructure Security Agency. https://www.cisa.gov/news-events/alerts/2013/03/29/dns-amplification-attacks<br>
+(6) US-CERT. (2006). The continuing denial of service threat posed by DNS recursion (v2.0) US-CERT. https://www.cisa.gov/sites/default/files/publications/DNS-recursion033006.pdf<br>
+(7) What is Ipam?. Infoblox. (2025, September 4). https://www.infoblox.com/glossary/ipam-ip-address-management/<br>
+(8) What is recursive DNS? | cloudflare. Cloudflare. (n.d.). https://www.cloudflare.com/learning/dns/what-is-recursive-dns/<br>
 
