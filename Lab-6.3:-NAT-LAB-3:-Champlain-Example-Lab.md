@@ -37,4 +37,42 @@ In this lab, we will be using Champlain and the CNCS labs as an example for impl
 <br>**I labeled all my network interfaces and IP's for clarity**<br>
 <img width="1020" height="659" alt="Screenshot 2025-11-27 at 1 20 01 PM" src="https://github.com/user-attachments/assets/944ffd3d-13a5-4485-87b2-af08cf99a187" />
 
+# Configure PAT on **CC Border Router**
+* Foster and Skiff PC's need to be able to ping the BT server
+* [PAT Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.2:-NAT-Configuration-(PAT))
 
+### Define inside and outside on CC Border Router
+* fa0/0 is the 192.168.100.1 interface which is the private IP space so the inside network<br>
+```     
+CC-Border(config)#interface fastEthernet 0/0
+CC-Border(config-if)#ip nat inside
+CC-Border(config-if)#exit
+CC-Border(config)#interface fastEthernet 0/1
+CC-Border(config-if)#ip nat outside
+CC-Border(config-if)#exit
+```
+* ```ip route 0.0.0.0 0.0.0.0 219.93.144.2```
+
+### Create an Address Pool 
+We need to create an address pool for the Public IP addresses that the 192.168 PCs can use. I can't find a specific one we are supposed to use so I'm going to pick one from the Champlain Public Network -> 219.93.144.100<br>
+* ```CC-Border(config)#ip nat pool champlain 219.93.144.100 219.93.144.100 netmask 255.255.255.0```
+
+### Create an Access-List
+Need to define which internal IP's can use the public IP. We have multiple subnets (Foster and Skiff) that need to access it.<br>
+**Skiff**:<br>
+* ```CC-Border(config)#access-list 1 permit 192.168.1.0 0.0.0.255```<br>
+**Foster**:<br>
+* ```CC-Border(config)#access-list 1 permit 192.168.3.0 0.0.0.255```
+
+### Assign Pool and Access Rule to Interface
+* ```CC-Border(config)#ip nat inside source list 1 pool champlain overload```
+
+### Test
+* Ping BT server from PC's to generate NAT entries
+* Show NAT Table ([Tech Journal Entry](https://github.com/sullivaneg/TechJournal-NET330/wiki/Lab-6.2:-NAT-Configuration-(PAT)#ip-nat-table))
+
+### Troubleshooting 
+* Can't ping the BT Server so I pinged from each of the networks to each router above them until it reached the top.
+* Narrowed down the issue to the Burlington Telecom Router not being able to ping the server
+* BT Server
+  * IP address/subnet/gateway is correct and in the network
