@@ -59,7 +59,23 @@ R0(config-if)#exit
 * 10.0.0.2 should fail<br>
 <img width="323" height="90" alt="Screenshot 2025-11-27 at 11 30 28 AM" src="https://github.com/user-attachments/assets/36a55b01-b5da-4761-85b0-6408a81ec2e3" /><br>
 
-##
+## Configure Static NAT on R1
+1. Define "Inside" and "Outside" on your NAT interfaces:<br>
+```     
+R1(config)#interface fastEthernet 0/0
+R1(config-if)#ip nat inside
+R1(config-if)#exit
+R1(config)#interface serial 0/0/0
+R1(config-if)#ip nat outside
+R1(config-if)#exit
+```
+2. Create the Static Rule:<br>
+```R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1```
+
+***
+## Successful access of the Web Server from 50.0.0.1
+
+<img width="704" height="401" alt="Screenshot 2025-11-27 at 11 42 17 AM" src="https://github.com/user-attachments/assets/2ad720c7-1cc3-4f5f-9519-eeac4ef90f43" />
 
 
 
