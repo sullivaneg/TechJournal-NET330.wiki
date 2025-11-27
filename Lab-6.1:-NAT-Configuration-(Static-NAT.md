@@ -45,3 +45,21 @@ R0(config-if)#bandwidth 64
 R0(config-if)#no shutdown
 R0(config-if)#exit    
 ```
+
+## Configure Routing
+### R1
+```R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1```
+
+### R0
+```R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2```
+
+### Check Configuration
+* 20.0.0.1 and 30.0.0.1 should succeed<br>
+<img width="684" height="340" alt="Screenshot 2025-11-27 at 11 26 25 AM" src="https://github.com/user-attachments/assets/cf5c46c1-df15-4448-a83f-fb045b944997" /><br>
+* 10.0.0.2 should fail<br>
+<img width="323" height="90" alt="Screenshot 2025-11-27 at 11 30 28 AM" src="https://github.com/user-attachments/assets/36a55b01-b5da-4761-85b0-6408a81ec2e3" /><br>
+
+##
+
+
+
