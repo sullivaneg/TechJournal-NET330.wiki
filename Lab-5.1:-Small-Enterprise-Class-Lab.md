@@ -114,5 +114,8 @@ For this lab, I will design and build a small enterprise network (in Packet Trac
 4. Access the webpage by hostname on a pc<br>
 <img width="703" height="344" alt="image" src="https://github.com/user-attachments/assets/e28a78db-1df5-4353-95de-2ea97246f2db" />
 
+***
+# Finished Topology
+<img width="1161" height="526" alt="Screenshot 2025-11-27 at 2 27 26 AM" src="https://github.com/user-attachments/assets/10a70e79-01bd-43aa-b745-cb2248ce7b7e" />
 
 
