@@ -1,5 +1,5 @@
 # Overview
-We're going to be enabling DHCP for the network we designed in [[Lab 2.1 - Subnet Design]]. 
+We're going to be enabling DHCP for the network we designed in [[Lab 2.1: Subnet Design]]. 
 
 ***
 
