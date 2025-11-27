@@ -61,11 +61,11 @@ network
 ## Module 6: NAT
 > [[Module 6 Notes]]    
 >     
-> [[Lab 6.1: NAT Configuration - Static NAT]]   
+> [[Lab 6.1: NAT Configuration (Static NAT)]]   
 >    
-> [[Lab 6.2: NAT Configuration - PAT]]    
+> [[Lab 6.2: NAT Configuration (PAT)]]    
 >     
-> [[Lab 6.3: NAT LAB 3 - Champlain Example Lab]]
+> [[Lab 6.3: NAT LAB 3: Champlain Example Lab]]
 
 ## Module 7: 
 > [[Module 7 Notes]]
@@ -85,9 +85,9 @@ network
 >    
 > [[CL 9: BGP Hardware Lab]]    
 >    
-> [[9.1: Build-a-Network: Challenge 1]]     
+> [[9.1: Build a Network: Challenge 1]]     
 >    
-> [[9.2: Build-a-Network: Challenge 2]]    
+> [[9.2: Build a \-Network: Challenge 2]]    
 
 ## Module 11: Network Zoning   
 > [[Module 11 Notes]]     
