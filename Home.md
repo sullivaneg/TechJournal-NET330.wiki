@@ -87,14 +87,14 @@ network
 >    
 > [[9.1: Build a Network: Challenge 1]]     
 >    
-> [[9.2: Build a \-Network: Challenge 2]]    
+> [[9.2: Build a Network: Challenge 2]]    
 
 ## Module 11: Network Zoning   
 > [[Module 11 Notes]]     
 >    
 > Quiz 2    
 >   
-> [[Lab 11.1: Cisco Access-List Assignments]]
+> [[Lab 11.1: Cisco Access List Assignments]]
 
 ## Module 12: IPv6
 > [[Module 12 Notes]]    
