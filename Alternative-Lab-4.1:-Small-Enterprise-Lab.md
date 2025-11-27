@@ -92,7 +92,7 @@ To save the current configuration, the command is:
 * Add vlans ```vlan x``` ```name <name>```
 * Assign to interfaces 
 * * ```(config)interface range FastEthernet0/x-y```
-* * ```(config-if-range)switchport access vlan z``
+* * ```(config-if-range)switchport access vlan z```
 
 ### Assign proper IPs to each PC
 
