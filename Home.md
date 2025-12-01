@@ -67,10 +67,8 @@ network
 >     
 > [[Lab 6.3: NAT LAB 3: Champlain Example Lab]]
 
-## Module 7: 
-> [[Module 7 Notes]]
->    
-> [[Class Hardware Lab]]     
+## Module 7:  
+> Class Hardware Lab    
 > Quiz 1
 
 ## Module 8: OSPF
