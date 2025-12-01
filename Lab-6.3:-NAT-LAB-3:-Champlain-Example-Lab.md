@@ -77,6 +77,3 @@ Need to define which internal IP's can use the public IP. We have multiple subne
 * ```ip nat inside source static 192.168.7.3 219.93.144.3```
 * ```ip route 192.168.7.0 255.255.255.0 192.168.100.3```
 * ```access-list 1 permit 192.168.7.0 0.0.0.255```
-
-### Test
-
