@@ -72,9 +72,7 @@ network
 > Quiz 1
 
 ## Module 8: OSPF
-> [[Module 8 Notes]]    
->    
-> [[Lab 8.1A: OSPF Class Hardware Lab]]      
+> [[Module 8 Notes]]        
 >     
 > [[Lab 8.1B: OSPF PT Activity]]
 
