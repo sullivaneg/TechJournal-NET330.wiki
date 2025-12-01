@@ -74,7 +74,7 @@ Need to define which internal IP's can use the public IP. We have multiple subne
 <img width="436" height="69" alt="Screenshot 2025-11-27 at 4 11 54 PM" src="https://github.com/user-attachments/assets/1a9a71ef-497e-4484-b12a-f94ed7f7ca1f" />
 
 # Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server
-* ```ip nat inside source static 192.168.7.1 219.93.144.3```
+* ```ip nat inside source static 192.168.7.3 219.93.144.3```
 * ```ip route 192.168.7.0 255.255.255.0 192.168.100.3```
 * ```access-list 1 permit 192.168.7.0 0.0.0.255```
 
