@@ -45,7 +45,7 @@
     3. Identify any networks that the router is responsible to advertise
 * On Cisco
   1. Define router instance
-    * ```router bhp AS_Number_for_Router
+    * ```router bhp AS_Number_for_Router```
     * ```router bgp 1010```
   2. Identify peers
     * ```(config-router) neighbor ip_of_peer remote-as as-number_of_peer```
