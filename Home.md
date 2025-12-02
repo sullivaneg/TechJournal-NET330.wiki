@@ -75,6 +75,8 @@ network
 > [[Module 8 Notes]]        
 >     
 > [[Lab 8.1B: OSPF PT Activity]]
+> 
+> [[OSPF Authentication Assignment]]
 
 ## Module 9: BGP
 > [[Module 9 Notes]]     
