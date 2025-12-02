@@ -81,8 +81,6 @@ network
 ## Module 9: BGP
 > [[Module 9 Notes]]     
 >    
-> [[CL 9: BGP Hardware Lab]]    
->    
 > [[9.1: Build a Network: Challenge 1]]     
 >    
 > [[9.2: Build a Network: Challenge 2]]    
