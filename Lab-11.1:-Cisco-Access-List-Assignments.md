@@ -59,14 +59,42 @@ From PC3:<br>
 **Complete 2  out of 3 Additional Configurations (listed as Bonus Tasks in .pka) using Extended Access Lists on the appropriate router**<br>
 <img width="1279" height="348" alt="Screenshot 2025-12-04 at 11 51 56 PM" src="https://github.com/user-attachments/assets/8275baeb-6624-4cc2-b0d4-25bab635a15b" />
 
-### Task 3: Configure only Web access to the Web Server
-1. Web Server is off the fa0/0 interface of R1
-2. Create ACL
-  * ```ip access-list extended WEBACL```
-  * ```permit tcp host 200.200.200.1 host 192.168.20.201 eq 80```
-  * Keep the default deny
-3. Apply to Interface
-  * ```int fa 0/0```
-  * ```ip access-group WEBACL out```
+### Task 1: Configure the network to deny all access from the ISP to the File Server (192.168.20.210). Allow access from any other device.
+1. ```enable``` -> ```conf t```
+2. ```R1(config)#ip access-list extended TASK1```
+3. ```R1(config-ext-nacl)#deny ip 200.200.200.0 0.0.0.255 host 192.168.20.210```
+4. ```R1(config-ext-nacl)#permit ip any any```
+5. ```R1(config-ext-nacl)#exit```
+6. ```R1(config)#int fa 0/0```
+7. ```R1(config-if)#ip access-group TASK1 out```
+8. ```copy run start```
 
+#### Troubleshooting
+I was tired and I accidentally tried pinging .201 not .210 so when it worked I thought I messed something up, so I went back and deleted my deny statement and then rewrote it when I realized I had pinged the wrong server. But then my ping was working on the right server so I realized that now my order was wrong so I deleted the permit ip any any that was at the top and readded it and it fixed it!
 
+#### Test: 
+* Ping should fail from ISP but be successful from somewhere else
+<img width="668" height="116" alt="Screenshot 2025-12-05 at 12 54 55 AM" src="https://github.com/user-attachments/assets/b0ff4e3e-3ec7-4eeb-8bdc-e90446cbf054" />
+
+### Task 2: Configure only Mail access to the Mail Server (192.168.20.200)
+1. ```enable``` -> ```conf t```
+2. ```ip access-list extended TASK2```
+3. ```permit tcp any host 192.168.20.200 eq 25```
+4. Keep default denial
+5. ```int fa 0/0```
+6. ```ip access-group TASK2 out```
+7. ```copy run start```
+
+#### Test 
+* Go to PC command line
+* Telnet 192.168.20.200 25
+* Will show "Trying 192.168.20.200...Open" if port is open
+* Ctrl and the "]" key will cancel telnet
+* ping should fail<br>
+
+<img width="341" height="135" alt="Screenshot 2025-12-05 at 1 06 35 AM" src="https://github.com/user-attachments/assets/f9adf1d5-8993-4f84-b01a-6810c09f3460" /><br>
+
+<img width="427" height="246" alt="Screenshot 2025-12-05 at 1 07 21 AM" src="https://github.com/user-attachments/assets/0304f574-ea9d-474f-be93-f383a5ebb757" />
+
+### Show access-lists
+<img width="384" height="83" alt="Screenshot 2025-12-05 at 1 00 30 AM" src="https://github.com/user-attachments/assets/40b115b4-56fe-41f5-9a05-c64ee7027de9" />
