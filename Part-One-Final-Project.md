@@ -155,3 +155,13 @@ West-Distribution(config-router)#interface vlan 5
 West-Distribution(config-if)#ip ospf authentication message-digest       
 West-Distribution(config-if)#ip ospf message-digest-key 1 md5 NET330     
 ```
+
+
+***
+# Success
+<img width="1309" height="574" alt="Screenshot 2025-12-12 at 10 56 52 PM" src="https://github.com/user-attachments/assets/cb8656c0-08f7-44f6-9789-b41407fb7d6e" /><br>
+
+### Note: They were all successfully pinging, I think, before I saved the packet tracer file, so bug? Or I messed up somewhere
+<img width="1473" height="591" alt="Screenshot 2025-12-12 at 10 58 12 PM" src="https://github.com/user-attachments/assets/6c39dd47-8e19-4615-b268-af02d02ca4bd" />
+
+
