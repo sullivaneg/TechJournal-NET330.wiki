@@ -46,7 +46,7 @@ Everything in yellow needs to be done, everything in green has been assigned. <b
 2. Configure fa 0/2 to be a trunk port -> West Distribution
 3. Configure fa 0/3 to be a trunk port -> Central Distribution
 4. Configure fa 0/4 to be a trunk port -> East Distribution
-5. Configure fa 0/1 to be a trunk port -> Main Border
+5. Configure fa 0/1 to be a access port for backbone network-> Main Border
   * ```int range fa 0/1-4``` -> ```switchport mode trunk``` -> ```switchport trunk allowed vlan all```
 
 ## Router
@@ -55,29 +55,11 @@ Everything in yellow needs to be done, everything in green has been assigned. <b
   * ```interface g0/0```
   * ```Router(config-if)#ip address 152.16.10.1 255.255.255.0``` -> Wired to ISP Router
   * ```no shutdown```
-  * ```interface g0/0```
-  * ```Router(config-if)#ip address 152.16.10.1 255.255.255.0``` -> Wired to Main Switch
-  * ```no shutdown```
-3. ```Router(config-if)# ip route 0.0.0.0 0.0.0.0 152.16.10.254```
-4. Interface vlan interfaces (except psych and counseling)
-  * ```Router(config-if)#int vlan 2```
-  * ```Router(config-if)#ip address 172.16.0.1 255.255.252.0```
-  * ```Router(config-if)#int vlan 3```
-  * ```Router(config-if)#```
-  * ```Router(config-if)#ip address 172.16.4.1 255.255.252.0```
-  * ```Router(config-if)#int vlan 4```
-  * ```Router(config-if)#ip address 172.16.8.1 255.255.254.0```
-  * ```Router(config)#int vlan 8```
-  * ```Router(config-if)#ip address 172.16.13.1 255.255.255.0```
-  * ```Router(config-if)#int vlan 9```
-  * ```Router(config-if)#ip address 172.16.14.1 255.255.255.0```
-  * ```Router(config-if)#int vlan 10```
-  * ```Router(config-if)#ip address 172.16.15.1 255.255.255.0```
-
-<img width="477" height="206" alt="Screenshot 2025-12-12 at 9 43 41 PM" src="https://github.com/user-attachments/assets/921058df-2706-4eee-947f-100874070604" />
+  * ```interface g0/1```
+  * ```ip address 172.16.10.254 255.255.255.0```
 
 # Configure Distribution Switches
-1. Enable Routing on all
+1. Enable Routing on all -> add gateways of last resort ```ip route 0.0.0.0 0.0.0.0 172.16.10.254```
 2. Add VLANs to all
 3. Configure Trunk ports on West Dist.
   * ```West-Distribution(config)#int range fa 0/1-2```
@@ -95,7 +77,27 @@ Everything in yellow needs to be done, everything in green has been assigned. <b
   * ```east-distribution(config-if)#ip address 172.16.11.1 255.255.255.0```
   * ```east-distribution(config-if)#no shutdown```
 
+### VLAN Routing - Central Distribution Switch
+4. Interface vlan interfaces (except psych and counseling)
+  * ```interface vlan 2```
+  * ```ip address 172.16.0.1 255.255.252.0```
+  * ```int vlan 3```
+  * ```#ip address 172.16.4.1 255.255.252.0```
+  * ```int vlan 4```
+  * ```ip address 172.16.8.1 255.255.254.0```
+  * ```int vlan 5```
+  * ```ip address 172.16.10.1 255.255.255.0```
+  * ```int vlan 8```
+  * ```ip address 172.16.13.1 255.255.255.0```
+  * ```int vlan 9```
+  * ```ip address 172.16.14.1 255.255.255.0```
+  * ```int vlan 10```
+  * ```ip address 172.16.15.1 255.255.255.0```
+
+<br><img width="730" height="512" alt="Screenshot 2025-12-12 at 10 21 13 PM" src="https://github.com/user-attachments/assets/0c0642be-2665-472c-b7db-ecf731460611" />
+
 # Configure Edge Switches
+
 1. Add vlans to databases
 2. West Edge
   * Configure fa 0/1 as a trunk port for vlans 2,3,4,5
@@ -110,3 +112,46 @@ Everything in yellow needs to be done, everything in green has been assigned. <b
 5. East-Edge
   * Configure fa 0/1 as trunk port
   * Configure fa 0/2 as access port for vlan 6 (Psych-East can ping East-Distribution)
+
+# Configuring Backbone Network
+1. Central Distribution is already the gateway for vlan 5
+2. Router has an access port to an interface with ip address 172.16.10.254 (in the vlan 5)
+3. On East Dist.
+  * ```interface vlan 5```
+  * ```ip address 172.16.10.2 255.255.255.0```
+  * ```no shutdown```
+4. On West Dist. 
+  * ```interface vlan 10```
+  * ```ip address 172.16.10.3 255.255.255.0```
+  * ```no shutdown```
+5. Make sure all Dist switches have routes to the router - we set this earlier
+
+# Enable OSPF
+## Central Distribution
+```     
+Central-Distribution(config)#router ospf 1    
+Central-Distribution(config-router)#router-id 1.1.1.1     
+Central-Distribution(config-router)#network 172.16.0.0 0.0.255.255 area 0     
+```
+
+## West Distribution
+```      
+West-Distribution(config)#router ospf 1    
+West-Distribution(config-router)#router-id 3.3.3.3    
+West-Distribution(config-router)#network 172.16.0.0 0.0.255.255 area 0    
+```
+
+## East Distribution
+```        
+east-distribution(config)#router ospf 1    
+east-distribution(config-router)#router-id 2.2.2.2    
+east-distribution(config-router)#network 172.16.0.0 0.0.255.255 area 0          
+```
+
+# Enable ospf authentication
+On all three:     
+```     
+West-Distribution(config-router)#interface vlan 5     
+West-Distribution(config-if)#ip ospf authentication message-digest       
+West-Distribution(config-if)#ip ospf message-digest-key 1 md5 NET330     
+```
